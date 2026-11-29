@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<talendfile:ContextType xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd" xmi:id="_ZOdYgMSvEfGx8snyr4GViw" confirmationNeeded="false" name="Default">
+  <contextParameter xmi:id="_ZOdYgcSvEfGx8snyr4GViw" comment="" name="DB_POSTGRES_ANTAI_Login" prompt="DB_POSTGRES_ANTAI_Login?" promptNeeded="false" repositoryContextId="" type="id_String" value="antai"/>
+  <contextParameter xmi:id="_ZOdYgsSvEfGx8snyr4GViw" comment="" name="DB_POSTGRES_ANTAI_Schema" prompt="DB_POSTGRES_ANTAI_Schema?" promptNeeded="false" repositoryContextId="" type="id_String" value="I_OPE"/>
+  <contextParameter xmi:id="_ZOdYg8SvEfGx8snyr4GViw" comment="" name="DB_POSTGRES_ANTAI_Password" prompt="DB_POSTGRES_ANTAI_Password?" promptNeeded="false" repositoryContextId="" type="id_Password" value=""/>
+  <contextParameter xmi:id="_ZOdYhMSvEfGx8snyr4GViw" comment="" name="DB_POSTGRES_ANTAI_Server" prompt="DB_POSTGRES_ANTAI_Server?" promptNeeded="false" repositoryContextId="" type="id_String" value="localhost"/>
+  <contextParameter xmi:id="_ZOdYhcSvEfGx8snyr4GViw" comment="" name="DB_POSTGRES_ANTAI_Database" prompt="DB_POSTGRES_ANTAI_Database?" promptNeeded="false" repositoryContextId="" type="id_String" value="antai"/>
+  <contextParameter xmi:id="_ZOdYhsSvEfGx8snyr4GViw" comment="" name="DB_POSTGRES_ANTAI_AdditionalParams" prompt="DB_POSTGRES_ANTAI_AdditionalParams?" promptNeeded="false" repositoryContextId="" type="id_String" value=""/>
+  <contextParameter xmi:id="_ZOdYh8SvEfGx8snyr4GViw" comment="" name="DB_POSTGRES_ANTAI_Port" prompt="DB_POSTGRES_ANTAI_Port?" promptNeeded="false" repositoryContextId="" type="id_String" value="5436"/>
+</talendfile:ContextType>

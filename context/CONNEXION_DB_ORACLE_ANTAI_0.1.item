@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<talendfile:ContextType xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd" xmi:id="_gZo-EL1iEfGWPNrXWpWEWA" confirmationNeeded="false" name="Default">
+  <contextParameter xmi:id="_gZqMML1iEfGWPNrXWpWEWA" comment="l" name="serverName" prompt="serverName?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="localhost"/>
+  <contextParameter xmi:id="_gZqMMb1iEfGWPNrXWpWEWA" comment="" name="Database" prompt="Database?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="FREEPDB1"/>
+  <contextParameter xmi:id="_gZqMMr1iEfGWPNrXWpWEWA" comment="" name="schema" prompt="schema?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="ANTAI_RAW"/>
+  <contextParameter xmi:id="_gZqMM71iEfGWPNrXWpWEWA" comment="" name="user" prompt="user?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="antai_raw"/>
+  <contextParameter xmi:id="_gZqMNL1iEfGWPNrXWpWEWA" comment="" name="password" prompt="password?" promptNeeded="false" repositoryContextId="built-in" type="id_Password" value=""/>
+  <contextParameter xmi:id="_gZqMNb1iEfGWPNrXWpWEWA" comment="" name="port" prompt="port?" promptNeeded="false" repositoryContextId="built-in" type="id_Integer" value="1521"/>
+  <contextParameter xmi:id="_qi5M0L9hEfGWPNrXWpWEWA" comment="" name="additionnal" prompt="additionnal?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+</talendfile:ContextType>
